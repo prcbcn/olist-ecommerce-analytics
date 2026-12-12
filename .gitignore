@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Olist datasets
+data/
+*.csv
+*.parquet
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.pgpass
+
+# Python virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Power BI local files
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
