@@ -63,7 +63,7 @@ Raw datasets are not included in this repository.
 - [x] Repository initialization
 - [x] Project structure
 - [ ] Data discovery and profiling
-- [ ] PostgreSQL database setup
+- [x] PostgreSQL database setup
 - [ ] Bronze layer implementation
 - [ ] Silver layer implementation
 - [ ] Gold layer and dimensional modelling
